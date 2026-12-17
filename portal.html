@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Portal - Abu Unais Madrasah</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7f4;color:#26352c}
+header{background:#075b35;color:white;padding:22px;text-align:center}
+header h2{margin:0}
+main{max-width:950px;margin:45px auto;padding:15px;text-align:center}
+h1{color:#075b35}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
+.card{background:white;padding:30px 20px;border-radius:10px;box-shadow:0 3px 12px #0001}
+.card h2{color:#075b35}
+.card p{color:#65736a}
+button{background:#075b35;color:white;border:0;padding:12px 25px;border-radius:5px;font-size:15px}
+button:active{background:#edc34d;color:#173b28}
+a{color:white;text-decoration:none}
+.back{display:inline-block;margin-top:30px;background:#edc34d;color:#173b28;padding:12px 22px;border-radius:5px}
+footer{background:#063e26;color:white;text-align:center;padding:20px;margin-top:60px}
+</style>
+</head>
+<body>
+<header>
+<h2>ABU UNAIS MADRASAH</h2>
+<p>School Management Portal</p>
+</header>
+<main>
+<h1>Welcome to Our School Portal</h1>
+<p>Select your portal below to continue.</p>
+<div class="cards">
+<div class="card">
+<h2>Student Portal</h2>
+<p>Student records, attendance, results and Qur'an memorisation progress.</p>
+<button onclick="alert('Student login will be activated in the next development stage.')">Student Login</button>
+</div>
+<div class="card">
+<h2>Teacher Portal</h2>
+<p>Manage attendance, student results, lessons and progress reports.</p>
+<button onclick="alert('Teacher login will be activated in the next development stage.')">Teacher Login</button>
+</div>
+<div class="card">
+<h2>Admin Portal</h2>
+<p>Manage students, teachers, admissions, school records and reports.</p>
+<button onclick="alert('Administrator login will be activated in the next development stage.')">Admin Login</button>
+</div>
+</div>
+<a class="back" href="index.html">Back to Homepage</a>
+</main>
+<footer>
+<p>Abu Unais Madrasah Littahfizil Qur'an waddirasatil Islamiyyah</p>
+<p>Kanti Shagari, Kazaure, Jigawa State, Nigeria.</p>
+</footer>
+</body>
+</html>
