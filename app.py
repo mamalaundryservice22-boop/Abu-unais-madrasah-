@@ -3,13 +3,7 @@ import secrets
 import os
 from flask import Flask, request, redirect, session, render_template_string
 from werkzeug.security import check_password_hash, generate_password_hash
-if __name__ == "__main__":
-    @app.route("/portal")
-@app.route("/portal.html")
-def portal_page():
-    return render_template_string(
-        open("portal.html", encoding="utf-8").read()
-    )
+
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
 
