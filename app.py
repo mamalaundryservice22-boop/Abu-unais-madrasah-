@@ -6,12 +6,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
-@app.route("/portal")
-@app.route("/portal.html")
-def portal_page():
-    return render_template_string(
-        open("portal.html", encoding="utf-8").read()
-    )
+
 def database():
     db = sqlite3.connect(os.environ.get("DATABASE_PATH", "abu_unais.db"))
     db.row_factory = sqlite3.Row
